@@ -1,7 +1,7 @@
 {
-  "version": "20.28.2",
-  "versionCode": 36,
-  "downloadUrl": "https://github.com/manvok/Sales-Tracker-Pro/releases/download/v20.28.2/app-release.apk",
+  "version": "30.28.10",
+  "versionCode": 37,
+  "downloadUrl": "https://github.com/manvok/Sales-Tracker-Pro/releases/download/v30.28.10/app-release.apk",
   "releaseNotes": "Bug fixes and improvements",
   "forceUpdate": false
 }
